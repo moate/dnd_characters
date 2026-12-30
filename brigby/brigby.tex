@@ -1,0 +1,210 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.25in,top=0.3in,bottom=0.3in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+
+\definecolor{dndmaroon}{RGB}{107,20,38}
+\definecolor{boxbg}{RGB}{248,246,240}
+\definecolor{headerbg}{RGB}{238,234,222}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% Top Header Banner
+\noindent\colorbox{dndmaroon}{%
+  \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+    \color{white}%
+    \vspace{3pt}%
+    \begin{minipage}{0.65\textwidth}
+      {\Large \textbf{\textsc{Brigby}}} \\[1pt]
+      {\scriptsize \textbf{DUNGEONS \& DRAGONS 3.5 EDITION --- CHARACTER SHEET}}
+    \end{minipage}%
+    \begin{minipage}{0.33\textwidth}
+      \raggedleft
+      \tiny
+      \textbf{Alignment:} Chaotic Neutral\\[1pt]
+      \textbf{Deity:} Deneir (God of Writing \& Lore)
+    \end{minipage}%
+    \vspace{3pt}%
+  }%
+}%
+
+\vspace{1.5mm}
+
+% Subheader Bar
+\noindent\colorbox{headerbg}{%
+  \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+    \scriptsize
+    \tabcolsep=4pt
+    \begin{tabular}{@{}p{0.28\textwidth} p{0.22\textwidth} p{0.25\textwidth} p{0.22\textwidth}@{}}
+      \textbf{CLASS \& LEVEL:} & \textbf{RACE:} & \textbf{SIZE / GENDER:} & \textbf{EXPERIENCE:} \\
+      Barbarian 1 / Sorcerer 1 & Human & Medium / Male & 0 / 1,000 XP
+    \end{tabular}%
+  }%
+}%
+
+\vspace{2mm}
+
+\begin{minipage}[t]{0.31\textwidth}
+  % Portrait
+  \noindent\fcolorbox{dndmaroon}{boxbg}{%
+    \includegraphics[width=\linewidth]{brigby_portrait_3.jpg}%
+  }%
+  
+  \vspace{2mm}
+  
+  % Ability Scores
+  {\color{dndmaroon}\textbf{\small ABILITY SCORES}}
+  
+  \vspace{1mm}
+  \noindent\fcolorbox{dndmaroon}{boxbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \centering\scriptsize
+      \begin{tabular}{cc}
+        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{STR}\\[1pt]{\normalsize 15}\\[1pt]{\tiny +2}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{DEX}\\[1pt]{\normalsize 12}\\[1pt]{\tiny +1}}} \\
+        \noalign{\vspace{2pt}}
+        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{CON}\\[1pt]{\normalsize 15}\\[1pt]{\tiny +2}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{INT}\\[1pt]{\normalsize 10}\\[1pt]{\tiny +0}}} \\
+        \noalign{\vspace{2pt}}
+        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{WIS}\\[1pt]{\normalsize 10}\\[1pt]{\tiny +0}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{CHA}\\[1pt]{\normalsize 12}\\[1pt]{\tiny +1}}} \\
+      \end{tabular}
+    }%
+  }%
+
+  \vspace{2mm}
+
+  % Trained Skills
+  {\color{dndmaroon}\textbf{\small TRAINED SKILLS}}
+  
+  \vspace{1mm}
+  \noindent\fcolorbox{dndmaroon}{boxbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \scriptsize
+      \begin{tabular}{llr}
+        \textbf{SKILL} & \textbf{KEY} & \textbf{MOD} \\
+        \midrule
+        Climb & STR & \textbf{+6} \\
+        Intimidate & CHA & \textbf{+5} \\
+        Handle Animal & CHA & \textbf{+5} \\
+        Listen & WIS & \textbf{+4} \\
+        Survival & WIS & \textbf{+4}
+      \end{tabular}
+    }%
+  }%
+
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.67\textwidth}
+
+  % Combat Overview
+  {\color{dndmaroon}\textbf{\small COMBAT OVERVIEW}}
+  
+  \vspace{1mm}
+  \noindent\fcolorbox{dndmaroon}{boxbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \centering\scriptsize
+      \begin{tabular}{cc}
+        \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{HIT POINTS}\\[1pt]{\normalsize 14}\\[1pt]{\tiny 1d12 + 2 CON}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{ARMOR CLASS}\\[1pt]{\normalsize 11}\\[1pt]{\tiny 10 + 1 DEX}}} \\
+        \noalign{\vspace{2pt}}
+        \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{INITIATIVE}\\[1pt]{\normalsize +1}\\[1pt]{\tiny +1 DEX}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{BASE ATTACK}\\[1pt]{\normalsize +1}\\[1pt]{\tiny Melee +3}}} \\
+      \end{tabular}
+      \vspace{2mm}
+      \begin{tabular}{ccc}
+        \fcolorbox{dndmaroon}{white}{\parbox{0.30\linewidth}{\centering\textbf{FORTITUDE}\\[1pt]{\normalsize +4}\\[1pt]{\tiny Base +2, CON +2}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.30\linewidth}{\centering\textbf{REFLEX}\\[1pt]{\normalsize +1}\\[1pt]{\tiny Base +0, DEX +1}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.30\linewidth}{\centering\textbf{WILL}\\[1pt]{\normalsize +0}\\[1pt]{\tiny Base +0, WIS +0}}} \\
+      \end{tabular}
+    }%
+  }%
+
+  \vspace{2mm}
+
+  % Primary Weapon
+  {\color{dndmaroon}\textbf{\small PRIMARY WEAPON}}
+  
+  \vspace{1mm}
+  \noindent\fcolorbox{dndmaroon}{boxbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \scriptsize
+      \begin{tabular}{lllll}
+        \textbf{WEAPON} & \textbf{ATTACK} & \textbf{DAMAGE} & \textbf{CRITICAL} & \textbf{TYPE} \\
+        Greataxe (2H) & +3 & 1d12+3 & $\times$3 & Slashing
+      \end{tabular}
+    }%
+  }%
+
+  \vspace{2mm}
+
+  % Feats & Special Abilities
+  {\color{dndmaroon}\textbf{\small FEATS \& SPECIAL ABILITIES}}
+  
+  \vspace{1mm}
+  \noindent\fcolorbox{dndmaroon}{boxbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \scriptsize
+      \textbf{Rage (Ex) --- 1/day (Duration: 5 rounds):} +4 STR (+2 melee atk/dmg), +4 CON (+2 HP/level), +2 morale bonus to Will saves, $-2$ AC. \textit{Post-Rage:} Fatigued ($-2$ STR, $-2$ DEX) for remainder of encounter.\\[2pt]
+      \textbf{Power Attack (Feat):} Subtract up to $-1$ from attack rolls to add +2 to 2-handed damage rolls.\\[2pt]
+      \textbf{Cleave (Feat):} When dropping an opponent, instantly gain an extra melee attack against another adjacent target.\\[2pt]
+      \textbf{Fast Movement (Ex):} +10 ft. to land speed in light/medium armor or unarmored (Total Speed: 40 ft.).
+    }%
+  }%
+
+  \vspace{2mm}
+
+  % Equipment & Inventory
+  {\color{dndmaroon}\textbf{\small EQUIPMENT \& INVENTORY}}
+  
+  \vspace{1mm}
+  \noindent\fcolorbox{dndmaroon}{boxbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \scriptsize
+      \begin{minipage}[t]{0.48\linewidth}
+        \textbf{Worn \& Carried:}\\[1pt]
+        --- Tattered Wizard's Robe \& Hat\\
+        --- Heavy Metal-Bound Tome\\
+        --- Backpack \& Bedroll\\
+        --- Flint \& Steel
+      \end{minipage}%
+      \begin{minipage}[t]{0.48\linewidth}
+        \textbf{Consumables \& Wealth:}\\[1pt]
+        --- Waterskin \& Rations (4 days)\\
+        --- Reagent Pouch\\[2pt]
+        \textbf{Wealth:} 89 pp
+      \end{minipage}
+    }%
+  }%
+
+  \vspace{2mm}
+
+  % Character Concept
+  {\color{dndmaroon}\textbf{\small CHARACTER CONCEPT}}
+  
+  \vspace{1mm}
+  \noindent\fcolorbox{dndmaroon}{boxbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \scriptsize\itshape
+      "Brigby stands tall and imposing, his bulging muscles straining against the shreds of a tattered wizard's robe. Wearing a crooked wizard's hat with solemn pride, he is firmly convinced his ferocious rage is simply high-level martial arcana. He clutches a heavy tome with absolute reverence and bears Deneir's insignia across his back."
+    }%
+  }%
+
+\end{minipage}
+
+\vspace{1mm}
+\noindent\tiny
+\begin{minipage}{0.5\textwidth}
+  Brigby --- Level 1 Human Barbarian
+\end{minipage}%
+\begin{minipage}{0.5\textwidth}
+  \raggedleft
+  D\&D 3.5 Character Sheet
+\end{minipage}
+
+\end{document}
