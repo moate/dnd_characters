@@ -52,8 +52,10 @@
 
 \vspace{2mm}
 
-% Left Column (Portrait + Ability Scores + Skills) beside Right Column (Combat Overview, etc.) starting at top
-\begin{minipage}[t]{0.28\textwidth}
+% Side-by-side Top-Aligned Minipages with \vspace{0pt} for perfect baseline alignment
+\noindent
+\begin{minipage}[t]{0.28\textwidth}%
+  \vspace{0pt}%
   % Portrait
   \noindent\fcolorbox{dndmaroon}{boxbg}{%
     \includegraphics[width=\linewidth]{brigby_portrait_3.jpg}%
@@ -68,15 +70,15 @@
   \noindent\fcolorbox{dndmaroon}{boxbg}{%
     \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
       \centering\scriptsize
-      \begin{tabular}{cc}
-        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{STR}\\[1pt]{\normalsize 15}\\[1pt]{\tiny +2}}} &
-        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{DEX}\\[1pt]{\normalsize 12}\\[1pt]{\tiny +1}}} \\
+      \begin{tabular}{@{}cc@{}}
+        \fcolorbox{dndmaroon}{white}{\parbox{0.44\linewidth}{\centering\textbf{STR}\\[1pt]{\normalsize 15}\\[1pt]{\tiny +2}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.44\linewidth}{\centering\textbf{DEX}\\[1pt]{\normalsize 12}\\[1pt]{\tiny +1}}} \\
         \noalign{\vspace{2pt}}
-        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{CON}\\[1pt]{\normalsize 15}\\[1pt]{\tiny +2}}} &
-        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{INT}\\[1pt]{\normalsize 10}\\[1pt]{\tiny +0}}} \\
+        \fcolorbox{dndmaroon}{white}{\parbox{0.44\linewidth}{\centering\textbf{CON}\\[1pt]{\normalsize 15}\\[1pt]{\tiny +2}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.44\linewidth}{\centering\textbf{INT}\\[1pt]{\normalsize 10}\\[1pt]{\tiny +0}}} \\
         \noalign{\vspace{2pt}}
-        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{WIS}\\[1pt]{\normalsize 10}\\[1pt]{\tiny +0}}} &
-        \fcolorbox{dndmaroon}{white}{\parbox{0.41\linewidth}{\centering\textbf{CHA}\\[1pt]{\normalsize 12}\\[1pt]{\tiny +1}}} \\
+        \fcolorbox{dndmaroon}{white}{\parbox{0.44\linewidth}{\centering\textbf{WIS}\\[1pt]{\normalsize 10}\\[1pt]{\tiny +0}}} &
+        \fcolorbox{dndmaroon}{white}{\parbox{0.44\linewidth}{\centering\textbf{CHA}\\[1pt]{\normalsize 12}\\[1pt]{\tiny +1}}} \\
       \end{tabular}
     }%
   }%
@@ -90,7 +92,7 @@
   \noindent\fcolorbox{dndmaroon}{boxbg}{%
     \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
       \scriptsize
-      \begin{tabular}{llr}
+      \begin{tabular}{@{}llr@{}}
         \textbf{SKILL} & \textbf{KEY} & \textbf{MOD} \\
         \midrule
         Climb & STR & \textbf{+6 (+8*)} \\
@@ -104,10 +106,10 @@
       \\[2pt]\tiny\itshape * +8 while Raging (+4 STR)
     }%
   }%
-
 \end{minipage}%
 \hfill
-\begin{minipage}[t]{0.70\textwidth}
+\begin{minipage}[t]{0.68\textwidth}%
+  \vspace{0pt}%
 
   % Combat Overview (Normal)
   {\color{dndmaroon}\textbf{\small COMBAT OVERVIEW (NORMAL)}}
@@ -116,7 +118,7 @@
   \noindent\fcolorbox{dndmaroon}{boxbg}{%
     \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
       \centering\scriptsize
-      \begin{tabular}{cc}
+      \begin{tabular}{@{}cc@{}}
         \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{HIT POINTS}\\[1pt]{\normalsize 19}\\[1pt]{\tiny 12 Max d12 + 3 d4 + 4 CON}}} &
         \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{ARMOR CLASS}\\[1pt]{\normalsize 11 / 15*}\\[1pt]{\tiny 10+1 DEX / w/ Mage Armor}}} \\
         \noalign{\vspace{2pt}}
@@ -124,10 +126,10 @@
         \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{BASE ATTACK}\\[1pt]{\normalsize +1}\\[1pt]{\tiny Barb 1 / Sorc 0}}} \\
       \end{tabular}
       \vspace{2mm}
-      \begin{tabular}{ccc}
-        \fcolorbox{dndmaroon}{white}{\parbox{0.30\linewidth}{\centering\textbf{FORT}\\[1pt]{\normalsize +4}\\[1pt]{\tiny Base +2, CON +2}}} &
-        \fcolorbox{dndmaroon}{white}{\parbox{0.30\linewidth}{\centering\textbf{REF}\\[1pt]{\normalsize +1}\\[1pt]{\tiny Base +0, DEX +1}}} &
-        \fcolorbox{dndmaroon}{white}{\parbox{0.30\linewidth}{\centering\textbf{WILL}\\[1pt]{\normalsize +2}\\[1pt]{\tiny Base +0, WIS +2}}} \\
+      \begin{tabular}{@{}p{0.31\linewidth} p{0.31\linewidth} p{0.31\linewidth}@{}}
+        \centering\fcolorbox{dndmaroon}{white}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\centering\textbf{FORT}\\[1pt]{\normalsize +4}\\[1pt]{\tiny Base +2, CON +2}}} &
+        \centering\fcolorbox{dndmaroon}{white}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\centering\textbf{REF}\\[1pt]{\normalsize +1}\\[1pt]{\tiny Base +0, DEX +1}}} &
+        \centering\fcolorbox{dndmaroon}{white}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\centering\textbf{WILL}\\[1pt]{\normalsize +2}\\[1pt]{\tiny Base +0, WIS +2}}} \\
       \end{tabular}
     }%
   }%
@@ -141,7 +143,7 @@
   \noindent\fcolorbox{dndmaroon}{boxbg}{%
     \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
       \centering\scriptsize
-      \begin{tabular}{cc}
+      \begin{tabular}{@{}cc@{}}
         \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{RAGING HP}\\[1pt]{\normalsize 23}\\[1pt]{\tiny +4 Temporary HP}}} &
         \fcolorbox{dndmaroon}{white}{\parbox{0.46\linewidth}{\centering\textbf{RAGING AC}\\[1pt]{\normalsize 9 / 13*}\\[1pt]{\tiny 10+1 DEX -2 Rage}}} \\
         \noalign{\vspace{2pt}}
@@ -185,7 +187,6 @@
       \textbf{Arcane Spell Failure:} Somatic components in armor incur spell failure chance.
     }%
   }%
-
 \end{minipage}
 
 \newpage
@@ -265,7 +266,7 @@
 
 \vspace{1mm}
 \noindent\fcolorbox{dndmaroon}{boxbg}{%
-  \parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
     \small\itshape
     "Brigby stands tall and imposing, his bulging muscles straining against the shreds of a tattered, threadbare wizard's robe. Looking thoroughly worse for wear, he wears a battered, crooked wizard's hat with solemn pride. Having finally unlocked true arcane powers through sheer force of personality, he believes his martial ferocity and burgeoning spellcraft are simply two sides of the same glorious arcane coin. He clutches a heavy, metal-bound tome under one arm with absolute reverence, and bears a large tattoo of Deneir's insignia across his back."
   }%
