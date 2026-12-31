@@ -3,7 +3,7 @@
 ## General Information
 
 * **Name:** Rolla
-* **Class/Level:** Bard 1
+* **Class/Level:** Bard 2 <!-- ANNOTATION: Advanced from Bard 1 to Bard 2 -->
 * **Race:** Gnome (Small Humanoid)
 * **Gender:** Female
 * **Alignment:** Lawful Good
@@ -12,7 +12,7 @@
 * **Age:** 40
 * **Height:** 3' 2"
 * **Weight:** 38 lbs
-* **XP:** 0 / 1,000
+* **XP:** 1,000 / 3,000 <!-- ANNOTATION: XP updated to 1,000 (Level 2 threshold) -->
 
 ## Ability Scores
 
@@ -27,23 +27,23 @@
 
 ## Combat & Vital Statistics
 
-* **Hit Points (HP):** 8 (1d6 + 2 CON)
+* **Hit Points (HP):** 14 <!-- ANNOTATION: Increased from 8 to 14 (+6 HP: 4 average + 2 CON for level 2) --> (1d6 + 2 CON per level)
 * **Armor Class (AC):** 15 (+1 Size, +4 Dex), Touch 15, Flat-Footed 11
 * **Initiative:** +4 (+4 Dex)
 * **Speed:** 20 ft.
-* **Base Attack Bonus (BAB):** +0
-* **Grapple Modifier:** -5 (+0 BAB, -1 Str, -4 Size)
+* **Base Attack Bonus (BAB):** +1 <!-- ANNOTATION: Increased from +0 to +1 for Bard Level 2 -->
+* **Grapple Modifier:** -4 <!-- ANNOTATION: Adjusted from -5 to -4 due to +1 BAB --> (+1 BAB, -1 Str, -4 Size)
 
 ### Saving Throws
 
 * **Fortitude:** +2 (+0 Base, +2 Con)
-* **Reflex:** +6 (+2 Base, +4 Dex)
-* **Will:** +5 (+2 Base, +3 Wis)
+* **Reflex:** +7 <!-- ANNOTATION: Increased from +6 to +7 (Base save improved from +2 to +3) --> (+3 Base, +4 Dex)
+* **Will:** +6 <!-- ANNOTATION: Increased from +5 to +6 (Base save improved from +2 to +3) --> (+3 Base, +3 Wis)
   * *(+2 racial bonus on saving throws against illusions)*
 
 ### Attacks
 
-* **Small Rusty Short Sword:** Melee +0 to hit (+0 BAB, -1 Str, +1 Size), 1d6-2 damage (min 1), Crit 19-20/x2
+* **Small Rusty Short Sword:** Melee +1 <!-- ANNOTATION: Attack bonus increased from +0 to +1 --> to hit (+1 BAB, -1 Str, +1 Size), 1d6-2 damage (min 1), Crit 19-20/x2
 
 ## Class Features & Racial Traits
 
@@ -64,7 +64,7 @@
 ### Class Features (Bard)
 
 * **Proficiencies:** Simple weapons, plus longsword, rapier, sap, short sword, shortbow, whip. Light armor, shields (except tower shields).
-* **Bardic Knowledge (Ex):** +2 bonus (+1 level, +1 Int) to check whether she knows relevant information regarding local notable people, legendary items, or noteworthy places.
+* **Bardic Knowledge (Ex):** +3 <!-- ANNOTATION: Increased from +2 to +3 based on character level 2 + INT modifier 1 --> bonus (+2 level, +1 Int) to check whether she knows relevant information regarding local notable people, legendary items, or noteworthy places.
 
 ### Bardic Music (5/day)
 
@@ -83,20 +83,22 @@
 
 ## Spells (Bard)
 
-* **Caster Level:** 1st
+* **Caster Level:** 2nd <!-- ANNOTATION: Caster level increased to 2nd -->
 * **Spell Save DC:** $10 + \text{Spell Level} + 4 \text{ (CHA)}$ ($14 + \text{Spell Level}$)
   * *(Illusion Spells DC:* $15 + \text{Spell Level}$ *due to Gnome racial bonus)*
 
 ### Spells Known & Daily Slots
 
-* **0-Level Cantrips (4 known, 2 slots/day):**
+* **0-Level Cantrips (5 known <!-- ANNOTATION: Increased from 4 to 5 known cantrips -->, 3 slots/day <!-- ANNOTATION: Increased from 2 to 3 slots/day -->):**
   1. *Lullaby*
   2. *Detect Magic*
   3. *Light*
   4. *Summon Instrument*
-* **1st-Level Spells (2 known, 1 slot/day from bonus CHA slot):**
+  5. *Ghost Sound* <!-- ANNOTATION: Added Ghost Sound as new 0-level cantrip known -->
+* **1st-Level Spells (3 known <!-- ANNOTATION: Increased from 2 to 3 known 1st-level spells -->, 2 slots/day <!-- ANNOTATION: Increased from 1 to 2 base slots/day --> + 1 bonus CHA slot = 3 slots/day):**
   1. *Sleep*
   2. *Cure Light Wounds*
+  3. *Charm Person* <!-- ANNOTATION: Added Charm Person as new 1st-level spell known -->
 
 ### Detailed Spell Descriptions
 
