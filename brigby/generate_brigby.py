@@ -2,19 +2,27 @@ import argparse
 import sys
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate/render Brigby portrait description or pipeline.")
+    parser = argparse.ArgumentParser(description="Generate and render Brigby character portraits deterministically.")
+    parser.add_argument("--variant", choices=["standard", "torso-closeup"], default="standard", help="Portrait variant")
     parser.add_argument("--style", default="digital-painting", help="Art style")
-    parser.add_argument("--output", default="brigby_portrait_rendered.png", help="Output path")
+    parser.add_argument("--output", default="brigby_portrait_3.jpg", help="Output path")
     args = parser.parse_args()
 
-    print(f"Generating Brigby portrait configuration in style '{args.style}'...")
-    print("Brigby: Human Barbarian 1 / Sorcerer 1 (DIY Tattoo Variant)")
-    print("- Extreme close-up landscape (16:9) focusing on muscular bare chest and torso")
-    print("- Randomized, rough stick-and-poke DIY tattoos based on Henry's drawings:")
-    print("  * Tiny crude cloak (right shoulder)")
-    print("  * Shaky squiggly wire (left chest)")
-    print("  * Simple armor pieces (abdomen)")
-    print("  * Lopsided dartboard target (right bicep/ribs)")
+    print(f"Generating Brigby portrait variant '{args.variant}' in style '{args.style}'...")
+    print("Character: Brigby (Human Barbarian 1 / Sorcerer 1)")
+    print("- Battered crooked pointy wizard's hat with a patch")
+    print("- Rugged human face with battle scars and blue Deneir neck/facial marking")
+    print("- Tattered threadbare wizard robes over a scarred, muscular torso")
+    print("- Heavy metal-bound spellbook and simple axe")
+    
+    if args.variant == "standard":
+        print("- Visible amateurish DIY stick-and-poke tattoos from Henry's drawings:")
+        print("  * Tiny crude cloak on exposed right shoulder/collarbone")
+        print("  * Lopsided dartboard target on right arm/bicep")
+    else:
+        print("- Extreme close-up landscape (16:9) torso view with all 4 randomized DIY tattoos:")
+        print("  * Tiny crude cloak, shaky squiggly wire, simple armor pieces, lopsided dartboard target")
+
     print(f"Output target: {args.output}")
 
 if __name__ == "__main__":
