@@ -19,6 +19,9 @@ def main():
         print("- Visible amateurish DIY stick-and-poke tattoos from Henry's drawings:")
         print("  * Tiny crude cloak on exposed right shoulder/collarbone")
         print("  * Lopsided dartboard target on right arm/bicep")
+    elif args.variant == "back":
+        print("- Extreme close-up landscape (16:9) back view:")
+        print("  * Large detailed blue tattoo of Deneir's insignia (eye above open book with sunburst rays) centered on upper back")
     else:
         print("- Extreme close-up landscape (16:9) torso view with all 4 randomized DIY tattoos:")
         print("  * Tiny crude cloak, shaky squiggly wire, simple armor pieces, lopsided dartboard target")
